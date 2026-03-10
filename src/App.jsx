@@ -42,7 +42,7 @@ function App() {
         <section className="about">
           <h2>Миний Тухай</h2>
           <p>Би 2026 оны IT инженер бөгөөд технологийн дэвшилтэд анхаардаг. Хиймэл оюун ухаан, квантын тооцоолол, кибер аюулгүй байдал зэрэг салбаруудад ажиллаж байна.</p>
-          <img src="/placeholder.jpg" alt="Миний зураг" className="photo" />
+          <img src="/zurga.png" alt="Миний зураг" className="photo" />
           {showDetails && (
             <div className="details">
               <p>2026 онд би шинэ технологийн трендүүдийг судалж, инновацийн төслүүдэд оролцож байна.</p>
